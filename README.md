@@ -1,7 +1,5 @@
 # Random-cluster measures with 0 < q < 1 are not monotone in p
 
-Zenodo: [10.13140/rg.2.2.29754.96969](https://doi.org/10.13140/rg.2.2.29754.96969)
-
 Zenodo: [doi:10.5281/zenodo.23329432](https://doi.org/10.5281/zenodo.23329432) (all versions).
 
 Companion material for the paper of the same title (Y. Shmalo, October 2026). [Read the paper](paper/main.pdf).
